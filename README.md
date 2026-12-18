@@ -1,7 +1,7 @@
 # 👋 Hey, I'm Mohamed Ayman
 
 💻 **Full-Stack Developer** (React ⚛️ + Django 🐍)  
-🎨 **UI/UX Designer** | 🌐 **WordPress  developer*  
+🎨 **UI/UX Designer** | 🌐 **WordPress  developer**
 🚀 Passionate about building modern, responsive & user-friendly apps.  
 
 ---
